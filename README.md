@@ -322,20 +322,6 @@ Reports include:
 
 ---
 
-# 📸 Screenshots
-
-> Add screenshots here.
-
-- Login Page
-- Admin Dashboard
-- Student Dashboard
-- Geofence Configuration
-- Attendance History
-- PDF Report
-- Excel Report
-
----
-
 # 🚀 Installation
 
 ## Clone Repository
